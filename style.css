@@ -1,0 +1,53 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #1a1a1a, #0f0f0f);
+  font-family: Arial, sans-serif;
+  color: #fff;
+  overflow: hidden;
+}
+
+canvas {
+  border: 3px solid #0f0;
+  background-color: #000;
+  display: none;
+}
+
+.hud {
+  position: absolute;
+  top: 10px;
+  display: flex;
+  justify-content: space-between;
+  width: 400px;
+  font-size: 18px;
+  font-weight: bold;
+  display: none;
+}
+
+.menu, .game-over {
+  position: absolute;
+  text-align: center;
+  background: rgba(0,0,0,0.8);
+  padding: 20px;
+  border-radius: 12px;
+  border: 2px solid #0f0;
+}
+
+button {
+  background: #0f0;
+  color: #000;
+  font-weight: bold;
+  padding: 10px 20px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #55ff55;
+}

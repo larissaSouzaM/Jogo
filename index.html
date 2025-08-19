@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Jogo da Cobrinha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="menu" id="menu">
+    <h1>🐍 Jogo da Cobrinha</h1>
+    <button onclick="startGame()">Iniciar Jogo</button>
+  </div>
+
+  <div class="hud">
+    <span id="score">Pontuação: 0</span>
+    <span id="record">Recorde: 0</span>
+  </div>
+
+  <canvas id="game" width="400" height="400"></canvas>
+
+  <div class="game-over" id="gameOver">
+    <h2>Fim de jogo!</h2>
+    <p id="finalScore"></p>
+    <button onclick="restartGame()">Jogar novamente</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
